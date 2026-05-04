@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "N:\\visual studio repos\\Advanced_Billing_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\advanced_billing_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:advanced_billing_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\discount\\cupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\discount\\cupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\discount\\volume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\discount\\volume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\discount\\seasonal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\discount\\seasonal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cupon.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Discount\\Cupon.cs",
+              "RelativeDocumentMoniker": "Domains\\Discount\\Cupon.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Discount\\Cupon.cs*",
+              "RelativeToolTip": "Domains\\Discount\\Cupon.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:22:08.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Volume.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Discount\\Volume.cs",
+              "RelativeDocumentMoniker": "Domains\\Discount\\Volume.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Discount\\Volume.cs*",
+              "RelativeToolTip": "Domains\\Discount\\Volume.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:21:25.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Seasonal.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Discount\\Seasonal.cs",
+              "RelativeDocumentMoniker": "Domains\\Discount\\Seasonal.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Discount\\Seasonal.cs*",
+              "RelativeToolTip": "Domains\\Discount\\Seasonal.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:19:48.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Advanced_Billing_System",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Advanced_Billing_System.csproj",
+              "RelativeDocumentMoniker": "Advanced_Billing_System.csproj",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Advanced_Billing_System.csproj*",
+              "RelativeToolTip": "Advanced_Billing_System.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T03:00:00.249Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

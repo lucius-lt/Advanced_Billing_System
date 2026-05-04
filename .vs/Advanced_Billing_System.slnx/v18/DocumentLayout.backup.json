@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "N:\\visual studio repos\\Advanced_Billing_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\entities\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\entities\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\discount\\discountpolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\discount\\discountpolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\billing\\tierbilling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\billing\\tierbilling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\billing\\billingstrategies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\billing\\billingstrategies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\billing\\tier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\billing\\tier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\billing\\usage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\billing\\usage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\billing\\flatbilling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\billing\\flatbilling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\e\\invoicestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\e\\invoicestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\entities\\tenat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\entities\\tenat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\domains\\entities\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:domains\\entities\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|n:\\visual studio repos\\advanced_billing_system\\advanced_billing_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4A67D778-B631-4606-B0E3-B46FE430074E}|Advanced_Billing_System.csproj|solutionrelative:advanced_billing_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DiscountPolicy.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Discount\\DiscountPolicy.cs",
+              "RelativeDocumentMoniker": "Domains\\Discount\\DiscountPolicy.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Discount\\DiscountPolicy.cs",
+              "RelativeToolTip": "Domains\\Discount\\DiscountPolicy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:13:41.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TierBilling.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Billing\\TierBilling.cs",
+              "RelativeDocumentMoniker": "Domains\\Billing\\TierBilling.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Billing\\TierBilling.cs",
+              "RelativeToolTip": "Domains\\Billing\\TierBilling.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:12:38.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tier.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Billing\\Tier.cs",
+              "RelativeDocumentMoniker": "Domains\\Billing\\Tier.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Billing\\Tier.cs",
+              "RelativeToolTip": "Domains\\Billing\\Tier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:10:44.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Usage.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Billing\\Usage.cs",
+              "RelativeDocumentMoniker": "Domains\\Billing\\Usage.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Billing\\Usage.cs",
+              "RelativeToolTip": "Domains\\Billing\\Usage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:09:12.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FlatBilling.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Billing\\FlatBilling.cs",
+              "RelativeDocumentMoniker": "Domains\\Billing\\FlatBilling.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Billing\\FlatBilling.cs",
+              "RelativeToolTip": "Domains\\Billing\\FlatBilling.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:08:20.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BillingStrategies.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Billing\\BillingStrategies.cs",
+              "RelativeDocumentMoniker": "Domains\\Billing\\BillingStrategies.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Billing\\BillingStrategies.cs",
+              "RelativeToolTip": "Domains\\Billing\\BillingStrategies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:07:12.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "Domains\\Entities\\Payment.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Entities\\Payment.cs",
+              "RelativeToolTip": "Domains\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:06:42.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Entities\\Invoice.cs",
+              "RelativeDocumentMoniker": "Domains\\Entities\\Invoice.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Entities\\Invoice.cs",
+              "RelativeToolTip": "Domains\\Entities\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:04:10.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Subscription.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Entities\\Subscription.cs",
+              "RelativeDocumentMoniker": "Domains\\Entities\\Subscription.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Entities\\Subscription.cs",
+              "RelativeToolTip": "Domains\\Entities\\Subscription.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA/wAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:03:20.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InvoiceStatus.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\E\\InvoiceStatus.cs",
+              "RelativeDocumentMoniker": "Domains\\E\\InvoiceStatus.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\E\\InvoiceStatus.cs",
+              "RelativeToolTip": "Domains\\E\\InvoiceStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:06:09.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Plan.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Entities\\Plan.cs",
+              "RelativeDocumentMoniker": "Domains\\Entities\\Plan.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Entities\\Plan.cs",
+              "RelativeToolTip": "Domains\\Entities\\Plan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:02:39.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Tenat.cs",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Entities\\Tenat.cs",
+              "RelativeDocumentMoniker": "Domains\\Entities\\Tenat.cs",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Domains\\Entities\\Tenat.cs",
+              "RelativeToolTip": "Domains\\Entities\\Tenat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:01:19.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Advanced_Billing_System",
+              "DocumentMoniker": "N:\\visual studio repos\\Advanced_Billing_System\\Advanced_Billing_System.csproj",
+              "RelativeDocumentMoniker": "Advanced_Billing_System.csproj",
+              "ToolTip": "N:\\visual studio repos\\Advanced_Billing_System\\Advanced_Billing_System.csproj",
+              "RelativeToolTip": "Advanced_Billing_System.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T03:00:00.249Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
